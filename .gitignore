@@ -54,3 +54,6 @@ logs/
 .vscode/
 *.swp
 *.swo
+# Keep safe env template tracked
+!.env.example
+Thumbs.db
