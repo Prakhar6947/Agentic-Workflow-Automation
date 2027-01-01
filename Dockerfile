@@ -3,7 +3,7 @@
 # Base: python:3.12-slim with non-root security context & healthcheck
 # ==============================================================================
 
-FROM python:3.12-slim AS runtime
+FROM python:3.15-slim AS runtime
 
 # Prevents Python from writing pyc files and buffering stdout/stderr
 ENV PYTHONDONTWRITEBYTECODE=1 \
